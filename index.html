@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KitobDunyo — Onlayn kitob do'koni</title>
+<link rel="icon" href="images/kitob2.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader">
+<div class="loader-book">
+<div class="page p1"></div>
+<div class="page p2"></div>
+<div class="page p3"></div>
+<div class="cover"></div>
+</div>
+<p class="loader-text">Kitoblar tayyorlanmoqda...</p>
+</div>
+<div class="glow" id="glow"></div>
+<div class="progress" id="progress"></div>
+<header class="nav" id="nav">
+<a href="#top" class="logo">
+<img src="images/favicon (2).svg" alt="logo">
+<span>KitobDunyo</span>
+</a>
+<nav class="links">
+<a href="#kitoblar">Kitoblar</a>
+<a href="#nega">Nega biz</a>
+<a href="#sharhlar">Sharhlar</a>
+<a href="#aloqa">Aloqa</a>
+</nav>
+<button class="cart-btn" id="cartBtn">
+<span class="cart-icon">🛒</span>
+<span class="cart-count" id="cartCount">0</span>
+</button>
+</header>
+<main id="top">
+<section class="hero">
+<div class="hero-text">
+<h1>
+<span class="word w1">O'qing.</span>
+<span class="word w2">Orzu qiling.</span>
+<span class="word w3">Yarating.</span>
+</h1>
+<p class="hero-sub">O'zbekistondagi eng jonli onlayn kitob do'koni. Har bir kitob sizning keyingi sarguzashtingiz.</p>
+<div class="hero-actions">
+<a href="#kitoblar" class="btn btn-main">Kitoblarni ko'rish</a>
+<button class="btn btn-ghost" id="randomBtn">Menga tasodifiy kitob 🎲</button>
+</div>
+<div class="stats">
+<div><b data-to="12500">0</b><small>kitob nomi</small></div>
+<div><b data-to="48000">0</b><small>xursand o'quvchi</small></div>
+<div><b data-to="14">0</b><small>viloyatga yetkazish</small></div>
+</div>
+</div>
+<div class="hero-stage">
+<div class="orbit o1"><img src="images/kitob2.svg" alt=""></div>
+<div class="orbit o2"><img src="images/kitob5.svg" alt=""></div>
+<div class="orbit o3"><img src="images/kitob8.svg" alt=""></div>
+<div class="book3d" id="book3d">
+<div class="face front"><img src="images/kitob1.svg" alt="Sehrli Tun"></div>
+<div class="face back"></div>
+<div class="face spine"></div>
+<div class="face pages"></div>
+</div>
+</div>
+</section>
+<div class="marquee">
+<div class="marquee-track">
+<span>📚 Bepul yetkazish 300 000 so'mdan</span>
+<span>⚡ Ertasi kuni yetkazamiz</span>
+<span>🎁 Har 5-kitobga sovg'a</span>
+<span>💜 Qaytarish 14 kun ichida</span>
+<span>📚 Bepul yetkazish 300 000 so'mdan</span>
+<span>⚡ Ertasi kuni yetkazamiz</span>
+<span>🎁 Har 5-kitobga sovg'a</span>
+<span>💜 Qaytarish 14 kun ichida</span>
+</div>
+</div>
+<section class="shop" id="kitoblar">
+<h2 class="title">Kitob javoni</h2>
+<div class="tools">
+<input type="search" id="search" placeholder="Kitob yoki muallif qidiring...">
+<div class="chips" id="chips"></div>
+<select id="sort">
+<option value="def">Tartib: odatiy</option>
+<option value="low">Arzonroq avval</option>
+<option value="high">Qimmatroq avval</option>
+<option value="az">A dan Z gacha</option>
+</select>
+</div>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty">Hech narsa topilmadi. Boshqa so'z yozib ko'ring.</p>
+</section>
+<section class="why" id="nega">
+<h2 class="title">Nega aynan KitobDunyo?</h2>
+<div class="why-grid">
+<article class="why-card">
+<div class="why-ico">🚀</div>
+<h3>Tezkor yetkazish</h3>
+<p>Toshkentda 24 soat ichida, viloyatlarga 2-3 kunda.</p>
+</article>
+<article class="why-card">
+<div class="why-ico">💎</div>
+<h3>Original kitoblar</h3>
+<p>Faqat noshirlardan to'g'ridan-to'g'ri olingan nusxalar.</p>
+</article>
+<article class="why-card">
+<div class="why-ico">🎧</div>
+<h3>Maslahatchi o'quvchilar</h3>
+<p>Qaysi kitobni tanlashni bilmasangiz, jamoamiz yordam beradi.</p>
+</article>
+<article class="why-card">
+<div class="why-ico">🔒</div>
+<h3>Xavfsiz to'lov</h3>
+<p>Click, Payme yoki yetkazganda naqd to'lang.</p>
+</article>
+</div>
+</section>
+<section class="reviews" id="sharhlar">
+<h2 class="title">O'quvchilar nima deydi</h2>
+<div class="slider">
+<blockquote class="review active">
+<p>Kitoblar ajoyib holatda keldi, o'ramidan boshlab hammasi didli. Do'stlarimga ham tavsiya qildim.</p>
+<cite>Madina, Toshkent</cite>
+</blockquote>
+<blockquote class="review">
+<p>Narxlar hamyonbop, yetkazish esa kutganimdan tez bo'ldi. Endi faqat shu yerdan olaman.</p>
+<cite>Ulug'bek, Samarqand</cite>
+</blockquote>
+<blockquote class="review">
+<p>Qidiruv va saralash juda qulay. Kerakli kitobni bir daqiqada topdim.</p>
+<cite>Shahlo, Buxoro</cite>
+</blockquote>
+<div class="dots" id="dots"></div>
+</div>
+</section>
+<section class="news">
+<h2>Yangi kitoblardan birinchi bo'lib xabar toping</h2>
+<form id="newsForm">
+<input type="email" id="email" placeholder="Email manzilingiz" required>
+<button class="btn btn-main" type="submit">Obuna bo'lish</button>
+</form>
+</section>
+</main>
+<footer class="footer" id="aloqa">
+<div class="foot-grid">
+<div>
+<div class="logo">
+<img src="images/favicon (2).svg" alt="logo">
+<span>KitobDunyo</span>
+</div>
+<p>Kitob — eng yaxshi sherik. Biz uni sizga eng tez yetkazamiz.</p>
+</div>
+<div>
+<h4>Bo'limlar</h4>
+<a href="#kitoblar">Kitoblar</a>
+<a href="#nega">Nega biz</a>
+<a href="#sharhlar">Sharhlar</a>
+</div>
+<div>
+<h4>Aloqa</h4>
+<p>📍 Toshkent, Amir Temur ko'chasi 12</p>
+<p>📞 +998 90 123 45 67</p>
+<p>✉️ salom@kitobdunyo.uz</p>
+</div>
+<div>
+<h4>Ijtimoiy tarmoqlar</h4>
+<div class="socials">
+<a href="#" aria-label="Telegram">✈️</a>
+<a href="#" aria-label="Instagram">📸</a>
+<a href="#" aria-label="YouTube">▶️</a>
+</div>
+</div>
+</div>
+<p class="copy">© 2026 KitobDunyo. Barcha huquqlar himoyalangan.</p>
+</footer>
+<aside class="drawer" id="drawer">
+<div class="drawer-head">
+<h3>Savatcha</h3>
+<button id="closeCart" class="x">✕</button>
+</div>
+<div class="drawer-list" id="cartList"></div>
+<div class="drawer-foot">
+<div class="total">
+<span>Jami:</span>
+<b id="total">0 so'm</b>
+</div>
+<button class="btn btn-main wide" id="checkout">Buyurtma berish</button>
+</div>
+</aside>
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal">
+<div class="modal-box" id="modalBox"></div>
+</div>
+<div class="toast" id="toast"></div>
+<canvas id="confetti"></canvas>
+<button class="totop" id="toTop">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
